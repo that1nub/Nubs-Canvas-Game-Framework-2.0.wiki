@@ -1,7 +1,7 @@
 ```javascript
 class Vector
 ```
-The Vector class is what is used for positioning and sizing entities. \
+The Vector class is what is used for positioning and sizing entities.
 # Usage:
 ```javascript
 new Vector(x, y = x);
