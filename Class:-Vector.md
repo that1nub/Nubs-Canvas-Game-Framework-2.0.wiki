@@ -1,4 +1,4 @@
-# Vector
+# Vector(x[, y])
 The Vector class is what is used for positioning and sizing entities.
 ## Properties
 * `Vector[0]`, `Vector.x`, `Vector.w` - All relate to the X value, or first value of the Vector.
