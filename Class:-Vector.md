@@ -14,7 +14,7 @@ myBox.size = new Vector(500);
 myBox.cornerRadius = 16;
 ```
 ### Output:
-![Example](https://nubstoys.xyz/game_framework_dev/vector_example_1.png)
+![Example](https://nubstoys.xyz/gfd/vector_example_1.png)
 # Example #2:
 ```javascript
 let boox = new Box();
@@ -23,4 +23,4 @@ boox.size = new Vector(boox.pos.w/2);
 boox.cornerRadius = 16;
 ```
 ### Output:
-![Example](https://nubstoys.xyz/game_framework_dev/vector_example_2.png)
+![Example](https://nubstoys.xyz/gfd/vector_example_2.png)
