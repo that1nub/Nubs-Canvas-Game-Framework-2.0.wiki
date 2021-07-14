@@ -48,19 +48,10 @@ The Color class is what is used for, well, coloring stuff :^).
 * Any CSS color is also determined already, just type `Color.[css_color_name]`, such as `Color.fuchsia` or `Color.aquamarine`.
 # Example #1: 
 ```javascript
-let myBox = new Box();
-myBox.pos = new Vector(6);
-myBox.size = new Vector(500);
-myBox.cornerRadius = 16;
+let colorDemo = new Box();
+colorDemo.pos.set(6);
+colorDemo.size.set(500);
+colorDemo.color = new Color("#0096ff");
 ```
 ### Output:
-![Example](https://nubstoys.xyz/gfd/vector_example_1.png)
-# Example #2:
-```javascript
-let boox = new Box();
-boox.pos = new Vector(128, 256);
-boox.size = new Vector(boox.pos.w/2);
-boox.cornerRadius = 16;
-```
-### Output:
-![Example](https://nubstoys.xyz/gfd/vector_example_2.png)
+A blue box :^)
