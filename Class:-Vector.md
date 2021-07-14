@@ -20,7 +20,7 @@ The Vector class is what is used for positioning and sizing entities.
   * `b` \<Vector> - The Vector to subtract from this `<Vector>`.
 * `<Vector>.mult(b)` \<Vector> - Multiplies the current `<Vector>` and Vector `b`.
   * `b` \<Vector> - The Vector to multiply this `<Vector>` by.
-* `<Vector>.dib(b)` \<Vector> - Divides the current `<Vector>` from Vector `b`.
+* `<Vector>.div(b)` \<Vector> - Divides the current `<Vector>` from Vector `b`.
   * `b` \<Vector> - The Vector to divide this `<Vector>` by.
 * `<Vector>.dot(b)` [\<number>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#number_type) - Gets the dot product of the current `<Vector>` and Vector `b`. The dot product is the sum of the `x`s multiplied and the `y`s multiplied.
   * `b` \<Vector> - The Vector to get the dot product from.
