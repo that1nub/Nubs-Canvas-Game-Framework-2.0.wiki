@@ -30,11 +30,22 @@ The Color class is what is used for, well, coloring stuff :^).
   * `b` \<Color> - The Color to multiply this `<Color>` by.
 * `<Color>.div(b)` \<Color> - Divides the current `<Color>` from Color `b`.
   * `b` \<Color> - The Color to divide this `<Color>` by.
-
-***
-These are to be updated later
 ## Class Functions & Properties
-
+* `Color.add(a, b)` \<Color> - Returns a new Color that is the sum of Color a and Color b.
+  * `a` \<Color> - The first color to operate with.
+  * `b` \<Color> - The second color to operate with.
+* `Color.sub(a, b)` \<Color> - Returns a new Color that is the difference between Color a and Color b.
+  * `a` \<Color> - The first color to operate with.
+  * `b` \<Color> - The second color to operate with.
+* `Color.mult(a, b)` \<Color> - Returns a new Color that is Color a and Color b multiplied together.
+  * `a` \<Color> - The first color to operate with.
+  * `b` \<Color> - The second color to operate with.
+* `Color.div(a, b)` \<Color> - Returns a new Color that is the quotient of Color a and Color b.
+  * `a` \<Color> - The first color to operate with.
+  * `b` \<Color> - The second color to operate with.
+* `Color.fromHex(hex)` \<Color> - Returns a new color determined from a string hexadecimal.
+  * `hex` [\<string>](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) - The string to be converted to a Color.
+* Any CSS color is also determined already, just type `Color.[css_color_name]`, such as `Color.fuchsia` or `Color.aquamarine`.
 # Example #1: 
 ```javascript
 let myBox = new Box();
